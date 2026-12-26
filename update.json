@@ -1,0 +1,10 @@
+{
+  "packageName": "com.ganfandw.geelauncher",
+  "versionCode": 261226036,
+  "version": "1.0.1",
+  "size": 17477670,
+  "sha256": "8438ef0482b0306c93884146c795216ca1494b374bdf7a9e06d9f5da77018c52",
+  "fileName": "GeeLauncher_v1.0.1_2026-12-26_1_systemuid.apk",
+  "note": "新增六款天气卡片，支持正方形布局和昼夜天气图标。优化车模、天空盒与桌面切换。新增会员中心，首次使用可免费试用 7 天，支持导入本车激活包。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261226036/GeeLauncher_v1.0.1_2026-12-26_1_systemuid.apk"
+}
