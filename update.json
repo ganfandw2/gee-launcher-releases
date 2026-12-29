@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 261226036,
-  "version": "1.0.1",
-  "size": 17477670,
-  "sha256": "8438ef0482b0306c93884146c795216ca1494b374bdf7a9e06d9f5da77018c52",
-  "fileName": "GeeLauncher_v1.0.1_2026-12-26_1_systemuid.apk",
-  "note": "新增六款天气卡片，支持正方形布局和昼夜天气图标。优化车模、天空盒与桌面切换。新增会员中心，首次使用可免费试用 7 天，支持导入本车激活包。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261226036/GeeLauncher_v1.0.1_2026-12-26_1_systemuid.apk"
+  "versionCode": 261229019,
+  "version": "1.0.3",
+  "size": 15399241,
+  "sha256": "c8501fb9d55f09966ee28ecf103c1e2d3c84cffe08d99ba2dc7339e93504bed4",
+  "fileName": "GeeLauncher_v1.0.3_2026-12-29_19_systemuid.apk",
+  "note": "修复 CarPlay 更换图标后在「应用建议」中搜不到或快捷方式失效的问题。已添加的快捷方式会跟随新图标更新。\n修复「应用建议」收起时漏显示第 8 个图标的问题。\n修正天空盒中路边草地向内凹陷、拉伸的显示问题。\n支持的车机默认开启系统救援。启动 60 秒后若仍未检测到桌面正常显示，会弹窗确认。点击「正常」即可取消，30 秒未确认时将尝试开启救援热点和无线 ADB。可在「设置 → 实验室 → 系统救援」关闭。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261229019/GeeLauncher_v1.0.3_2026-12-29_19_systemuid.apk"
 }
