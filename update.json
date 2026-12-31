@@ -1,11 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 261231015,
+  "versionCode": 261231017,
   "version": "1.0.4",
-  "size": 18666871,
-  "sha256": "e971658a04f8b95d345d16cf6b91ce80d153de73ed5f51246aefa1fac2835474",
-  "fileName": "GeeLauncher_v1.0.4_2026-12-31_15_systemuid.apk",
-  "note": "桌面运行时持续记录车辆信号，切到原车界面后也能保留操作前后的变化。新增 VHAL 属性、分区、读取结果及回调记录，补充后备箱、车窗、空调与行驶状态诊断。\n运行、系统及车辆日志按类别滚动保存，合计最多 32 MB。可在设置的「日志与诊断」中直接导出。\n检查更新和下载安装包优先使用加速线路，失败时自动尝试直连。更新检查会记录本地和云端构建号。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261231015/GeeLauncher_v1.0.4_2026-12-31_15_systemuid.apk",
-  "acceleratedUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261231015/GeeLauncher_v1.0.4_2026-12-31_15_systemuid.apk"
+  "size": 18670977,
+  "sha256": "523608d26d37790109c3f04239f1e2ce15bb78958e5158c80a2faa5b21609d57",
+  "fileName": "GeeLauncher_v1.0.4_2026-12-31_17_systemuid.apk",
+  "note": "修复部分车机在「全部应用」「添加应用」中偶尔缺少高德地图等应用的问题。打开列表时自动复核可用入口，补查系统桌面服务和已安装应用。\n应用更新改用独立清单。下载优先使用接口下发的加速链接，失败时自动切换至 GitHub 直连。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261231017/GeeLauncher_v1.0.4_2026-12-31_17_systemuid.apk"
 }
