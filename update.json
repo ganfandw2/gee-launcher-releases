@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 261229019,
-  "version": "1.0.3",
-  "size": 15399241,
-  "sha256": "c8501fb9d55f09966ee28ecf103c1e2d3c84cffe08d99ba2dc7339e93504bed4",
-  "fileName": "GeeLauncher_v1.0.3_2026-12-29_19_systemuid.apk",
-  "note": "修复 CarPlay 更换图标后在「应用建议」中搜不到或快捷方式失效的问题。已添加的快捷方式会跟随新图标更新。\n修复「应用建议」收起时漏显示第 8 个图标的问题。\n修正天空盒中路边草地向内凹陷、拉伸的显示问题。\n支持的车机默认开启系统救援。启动 60 秒后若仍未检测到桌面正常显示，会弹窗确认。点击「正常」即可取消，30 秒未确认时将尝试开启救援热点和无线 ADB。可在「设置 → 实验室 → 系统救援」关闭。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261229019/GeeLauncher_v1.0.3_2026-12-29_19_systemuid.apk"
+  "versionCode": 261231014,
+  "version": "1.0.4",
+  "size": 18638174,
+  "sha256": "edd1c69bbd4fde8435891920e4aed0ffb45cf052fc72f6818952b1e198c1c50e",
+  "fileName": "GeeLauncher_v1.0.4_2026-12-31_14_systemuid.apk",
+  "note": "桌面导航可选择已安装的地图，新增吉利地图快捷入口。所选地图不支持某个目的地时，可进入地图手动选择。\n26 款星瑞 FS11-A5 调整车门开关判断、四窗开度、天窗和空调分区读取，补充车辆电源、驻车制动与挡位记录。侧窗控制与空调设温仍需实车验证，具体功能以车机支持为准。\n手机扫码可混合多选文件，支持按文件指定类别。萌宠与萌宠时钟可共用已导入的动作包。\n涂装、日志、车辆信号等按分类保存到 Download/Geelauncher/。车机自制涂装可导出 PNG，会员涂装仍使用已签发的 ZIP。\n静态壁纸支持批量删除、排序和定时轮播。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261231014/GeeLauncher_v1.0.4_2026-12-31_14_systemuid.apk"
 }
