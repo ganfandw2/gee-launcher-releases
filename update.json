@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 261231018,
+  "versionCode": 261231020,
   "version": "1.0.4",
-  "size": 18675070,
-  "sha256": "bc8ad11651a33437c9aa18f48d4037599985b7bfb300cc8556c74eb701cdb2cc",
-  "fileName": "GeeLauncher_v1.0.4_2026-12-31_18_systemuid.apk",
-  "note": "优化车机启动后音乐卡片的播放来源识别。点击封面或歌名时会重新检查当前播放器，来源尚未就绪时自动重试。\n优先打开已有的播放器窗口，减少重复启动。歌曲匹配或暂无曲目信息时，可尝试打开上次确认的音乐应用。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261231018/GeeLauncher_v1.0.4_2026-12-31_18_systemuid.apk"
+  "size": 18679165,
+  "sha256": "9d2c948fbe446c2cea46cdeda05e468c668112cce8d32a046c5057048a12669a",
+  "fileName": "GeeLauncher_v1.0.4_2026-12-31_20_systemuid.apk",
+  "note": "修复「全部应用」「添加应用」和画中画选择列表偶尔找不到地图的问题。支持同时列出多份不同包名的高德地图，同名应用用包名片段区分。\n修复星瑞油量和续航可能被截断的日志值覆盖的问题，24 款优先使用与 GEE 表盘一致的读数。\n自制和导入的涂装可直接删除，保留原图、导出的 PNG 和原始 ZIP。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261231020/GeeLauncher_v1.0.4_2026-12-31_20_systemuid.apk"
 }
