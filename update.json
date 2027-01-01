@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 261231020,
-  "version": "1.0.4",
-  "size": 18679165,
-  "sha256": "9d2c948fbe446c2cea46cdeda05e468c668112cce8d32a046c5057048a12669a",
-  "fileName": "GeeLauncher_v1.0.4_2026-12-31_20_systemuid.apk",
-  "note": "修复「全部应用」「添加应用」和画中画选择列表偶尔找不到地图的问题。支持同时列出多份不同包名的高德地图，同名应用用包名片段区分。\n修复星瑞油量和续航可能被截断的日志值覆盖的问题，24 款优先使用与 GEE 表盘一致的读数。\n自制和导入的涂装可直接删除，保留原图、导出的 PNG 和原始 ZIP。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v261231020/GeeLauncher_v1.0.4_2026-12-31_20_systemuid.apk"
+  "versionCode": 270101007,
+  "version": "1.0.5",
+  "size": 19019873,
+  "sha256": "8dc554f9d7ca0cd7ae4a51bf2dabf71cef9f5e7b8e73f58caa6978d827f5b0b4",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-01_1_systemuid.apk",
+  "note": "新增底栏缩放。在「设置 → 主页组件」中可按 5% 调节，范围为 80%～130%。添加应用时可预览方形和长形图标，长按已有应用卡片可更改形状。\n首页组件支持拖动堆叠，双指上下滑动可切换组件。可选择是否露出后方标题、显示右侧圆点。\n新增图文使用指南，介绍组件堆叠、车模移动与缩放、三指下拉进入车内等操作。\n静态壁纸和视频壁纸可直接切换。优化车模渲染和远景层次，增加恢复默认设置入口，统一设置页和弹窗按钮样式。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101007/GeeLauncher_v1.0.5_2027-01-01_1_systemuid.apk"
 }
