@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 270101018,
+  "versionCode": 270102001,
   "version": "1.0.5",
-  "size": 19085369,
-  "sha256": "a7f43b5f5da3d671e14f9368f447201804a4aec9b5db2122b5562997caf88403",
-  "fileName": "GeeLauncher_v1.0.5_2027-01-01_10_systemuid.apk",
-  "note": "优化 Wi-Fi、蜂窝网络和电瓶电压显示，按车机实际支持的接口适配天窗及后备箱控制。支持机械解锁的车型需停车挂入 P 挡并确认，解锁后请手动开关后备箱。\n暂时隐藏短信验证码登录，保留密码登录和已有登录状态。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101018/GeeLauncher_v1.0.5_2027-01-01_10_systemuid.apk"
+  "size": 18863191,
+  "sha256": "9da040fef9d31b9c07b4c47ac939bf6fe1f919fba969fd1ae19ff9a347743c49",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-02_1_systemuid.apk",
+  "note": "Flyme Auto 支持使用原车状态栏，可单独设置挡位、电瓶电压、本次行程平均油耗、剩余续航和歌词胶囊。\n新增车辆音效，可分别设置主副驾开门、后备箱打开、天窗打开及驾驶模式切换时的提示音或语音播报。\n优化音乐卡片播放状态、网络信号显示及纯色底栏配色。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270102001/GeeLauncher_v1.0.5_2027-01-02_1_systemuid.apk"
 }
