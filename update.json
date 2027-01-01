@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 270101009,
+  "versionCode": 270101013,
   "version": "1.0.5",
-  "size": 19033539,
-  "sha256": "4a4170d579770a399f5a5c53721aa4396148310f0df6239d3e35e2ef7992eb90",
-  "fileName": "GeeLauncher_v1.0.5_2027-01-01_2_systemuid.apk",
-  "note": "25、26 款星瑞新增驾驶模式偏好。在「设置 → 车模与渲染」中选择模式，点「应用驾驶模式偏好」并确认即可动态切换。可用模式由原车决定，桌面不限制挡位或车速。\n支持按年款分别保存偏好，也可以记住上次模式。车机重启后可确认恢复，默认跟随原车。\n软件更新优先使用加速线路，连接失败时切换线路并尝试续传。下载时显示进度、速度和当前线路，统一更新页按钮尺寸与间距。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101009/GeeLauncher_v1.0.5_2027-01-01_2_systemuid.apk"
+  "size": 19067927,
+  "sha256": "915ffb6c0868d457a4da35be915228411719f1b3f58297cad571adaa721ba14d",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-01_6_systemuid.apk",
+  "note": "新增极简底栏。在「设置 → 主页组件 → 底栏样式」中可切换卡片底栏和极简底栏，两种样式分别记住缩放比例。\n极简底栏使用圆角方形应用图标，收紧相邻应用的间距。点组件图标可弹出或收起小面板。优化气泡背景和胎压图标。\n空调直接显示主驾设定温度，点左右箭头快捷调温，点中间温度打开空调面板。新增独立的 A/C 制冷开关，深色模式下温度选中时显示白色。只读或未获取状态时，对应控件置灰。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101013/GeeLauncher_v1.0.5_2027-01-01_6_systemuid.apk"
 }
