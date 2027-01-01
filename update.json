@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 270101007,
+  "versionCode": 270101009,
   "version": "1.0.5",
-  "size": 19019873,
-  "sha256": "8dc554f9d7ca0cd7ae4a51bf2dabf71cef9f5e7b8e73f58caa6978d827f5b0b4",
-  "fileName": "GeeLauncher_v1.0.5_2027-01-01_1_systemuid.apk",
-  "note": "新增底栏缩放。在「设置 → 主页组件」中可按 5% 调节，范围为 80%～130%。添加应用时可预览方形和长形图标，长按已有应用卡片可更改形状。\n首页组件支持拖动堆叠，双指上下滑动可切换组件。可选择是否露出后方标题、显示右侧圆点。\n新增图文使用指南，介绍组件堆叠、车模移动与缩放、三指下拉进入车内等操作。\n静态壁纸和视频壁纸可直接切换。优化车模渲染和远景层次，增加恢复默认设置入口，统一设置页和弹窗按钮样式。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101007/GeeLauncher_v1.0.5_2027-01-01_1_systemuid.apk"
+  "size": 19033539,
+  "sha256": "4a4170d579770a399f5a5c53721aa4396148310f0df6239d3e35e2ef7992eb90",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-01_2_systemuid.apk",
+  "note": "25、26 款星瑞新增驾驶模式偏好。在「设置 → 车模与渲染」中选择模式，点「应用驾驶模式偏好」并确认即可动态切换。可用模式由原车决定，桌面不限制挡位或车速。\n支持按年款分别保存偏好，也可以记住上次模式。车机重启后可确认恢复，默认跟随原车。\n软件更新优先使用加速线路，连接失败时切换线路并尝试续传。下载时显示进度、速度和当前线路，统一更新页按钮尺寸与间距。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101009/GeeLauncher_v1.0.5_2027-01-01_2_systemuid.apk"
 }
