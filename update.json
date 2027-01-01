@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 270101013,
+  "versionCode": 270101014,
   "version": "1.0.5",
-  "size": 19067927,
-  "sha256": "915ffb6c0868d457a4da35be915228411719f1b3f58297cad571adaa721ba14d",
-  "fileName": "GeeLauncher_v1.0.5_2027-01-01_6_systemuid.apk",
-  "note": "新增极简底栏。在「设置 → 主页组件 → 底栏样式」中可切换卡片底栏和极简底栏，两种样式分别记住缩放比例。\n极简底栏使用圆角方形应用图标，收紧相邻应用的间距。点组件图标可弹出或收起小面板。优化气泡背景和胎压图标。\n空调直接显示主驾设定温度，点左右箭头快捷调温，点中间温度打开空调面板。新增独立的 A/C 制冷开关，深色模式下温度选中时显示白色。只读或未获取状态时，对应控件置灰。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101013/GeeLauncher_v1.0.5_2027-01-01_6_systemuid.apk"
+  "size": 19072042,
+  "sha256": "1b811d4736c32b31a1bb3060ac72b2bc133c4e8efa63e12194ac8cd6e5ca95ee",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-01_7_systemuid.apk",
+  "note": "极简底栏播放音乐时，音乐图标自动换成专辑封面和歌名。点封面或歌名，即可打开播放控制面板。\n没有封面时显示音符和歌名，长歌名自动省略。暂停或停止后恢复音乐图标，短暂缓冲时保留当前布局。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101014/GeeLauncher_v1.0.5_2027-01-01_7_systemuid.apk"
 }
