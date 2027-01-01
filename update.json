@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 270101014,
+  "versionCode": 270101018,
   "version": "1.0.5",
-  "size": 19072042,
-  "sha256": "1b811d4736c32b31a1bb3060ac72b2bc133c4e8efa63e12194ac8cd6e5ca95ee",
-  "fileName": "GeeLauncher_v1.0.5_2027-01-01_7_systemuid.apk",
-  "note": "极简底栏播放音乐时，音乐图标自动换成专辑封面和歌名。点封面或歌名，即可打开播放控制面板。\n没有封面时显示音符和歌名，长歌名自动省略。暂停或停止后恢复音乐图标，短暂缓冲时保留当前布局。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101014/GeeLauncher_v1.0.5_2027-01-01_7_systemuid.apk"
+  "size": 19085369,
+  "sha256": "a7f43b5f5da3d671e14f9368f447201804a4aec9b5db2122b5562997caf88403",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-01_10_systemuid.apk",
+  "note": "优化 Wi-Fi、蜂窝网络和电瓶电压显示，按车机实际支持的接口适配天窗及后备箱控制。支持机械解锁的车型需停车挂入 P 挡并确认，解锁后请手动开关后备箱。\n暂时隐藏短信验证码登录，保留密码登录和已有登录状态。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270101018/GeeLauncher_v1.0.5_2027-01-01_10_systemuid.apk"
 }
