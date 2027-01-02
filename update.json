@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 270102002,
+  "versionCode": 270102013,
   "version": "1.0.5",
-  "size": 18867328,
-  "sha256": "2a3b8c0a72c6a712b446135fea237c23f33609ee0fcf733fe7f735b520ff2712",
-  "fileName": "GeeLauncher_v1.0.5_2027-01-02_2_systemuid.apk",
-  "note": "优化在线安装流程，校验通过的安装包会保存在 Download/Geelauncher/软件更新/。如果旧版提示解析软件包失败，请先用文件管理器手动覆盖安装本版。\n魔改车机按实际支持的空调分区和控制权限启用温度、风量、A/C 等操作，增加指令回读和安装失败日志。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270102002/GeeLauncher_v1.0.5_2027-01-02_2_systemuid.apk"
+  "size": 18929607,
+  "sha256": "c3e75e2b7bbab9a60e841db959873dbff7b8264b75eae63fc849d9a42bdeecef",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-02_13_systemuid.apk",
+  "note": "新增桌面配置 ZIP 导出和导入，可迁移布局、车辆设置、壁纸、涂装、萌宠及自定义音效，保留本机账号和登录状态。\n新增全局全面屏手势和一键息屏组件，双击屏幕即可亮屏。优化画中画编辑和移除、车门开启视角及 Flyme Auto 状态栏间距。\n优化桌面和底栏的息屏图标，统一音量与空调弹窗的加减按钮样式。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270102013/GeeLauncher_v1.0.5_2027-01-02_13_systemuid.apk"
 }
