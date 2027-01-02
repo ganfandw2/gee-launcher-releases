@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.geelauncher",
-  "versionCode": 270102001,
+  "versionCode": 270102002,
   "version": "1.0.5",
-  "size": 18863191,
-  "sha256": "9da040fef9d31b9c07b4c47ac939bf6fe1f919fba969fd1ae19ff9a347743c49",
-  "fileName": "GeeLauncher_v1.0.5_2027-01-02_1_systemuid.apk",
-  "note": "Flyme Auto 支持使用原车状态栏，可单独设置挡位、电瓶电压、本次行程平均油耗、剩余续航和歌词胶囊。\n新增车辆音效，可分别设置主副驾开门、后备箱打开、天窗打开及驾驶模式切换时的提示音或语音播报。\n优化音乐卡片播放状态、网络信号显示及纯色底栏配色。",
-  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270102001/GeeLauncher_v1.0.5_2027-01-02_1_systemuid.apk"
+  "size": 18867328,
+  "sha256": "2a3b8c0a72c6a712b446135fea237c23f33609ee0fcf733fe7f735b520ff2712",
+  "fileName": "GeeLauncher_v1.0.5_2027-01-02_2_systemuid.apk",
+  "note": "优化在线安装流程，校验通过的安装包会保存在 Download/Geelauncher/软件更新/。如果旧版提示解析软件包失败，请先用文件管理器手动覆盖安装本版。\n魔改车机按实际支持的空调分区和控制权限启用温度、风量、A/C 等操作，增加指令回读和安装失败日志。",
+  "downloadUrl": "https://github.com/ganfandw2/gee-launcher-releases/releases/download/v270102002/GeeLauncher_v1.0.5_2027-01-02_2_systemuid.apk"
 }
